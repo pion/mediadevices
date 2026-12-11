@@ -54,7 +54,7 @@ type AudioSource interface {
 type Track interface {
 	Source
 	// OnEnded registers a handler to receive an error from the media stream track.
-	// If the error is already occured before registering, the handler will be
+	// If the error is already occurred before registering, the handler will be
 	// immediately called.
 	OnEnded(func(error))
 	Kind() webrtc.RTPCodecType
