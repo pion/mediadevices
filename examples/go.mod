@@ -5,7 +5,7 @@ go 1.25.0
 require (
 	github.com/esimov/pigo v1.5.1
 	github.com/pion/mediadevices v0.0.0
-	github.com/pion/webrtc/v4 v4.2.29
+	github.com/pion/webrtc/v4 v4.2.30
 )
 
 require (
